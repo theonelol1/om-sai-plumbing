@@ -1,0 +1,5 @@
+# Replace https://example.com with your actual domain before deploying
+User-agent: *
+Allow: /
+
+Sitemap: https://example.com/sitemap.xml
